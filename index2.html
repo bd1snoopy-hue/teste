@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Uma mensagem...</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    background:linear-gradient(135deg,#0f0f0f,#241b24);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.container{
+    text-align:center;
+    max-width:650px;
+    padding:40px;
+    animation:fade 2s ease;
+}
+
+.heart{
+    font-size:60px;
+    animation:pulse 1.5s infinite;
+}
+
+h1{
+    margin-top:20px;
+    font-size:34px;
+}
+
+p{
+    margin-top:25px;
+    color:#d8d8d8;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.loading{
+    margin-top:40px;
+    width:180px;
+    height:5px;
+    background:#333;
+    border-radius:10px;
+    overflow:hidden;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.bar{
+    height:100%;
+    width:0%;
+    background:#ff4d6d;
+    animation:load 5s forwards;
+}
+
+
+@keyframes load{
+    from{width:0}
+    to{width:100%}
+}
+
+@keyframes pulse{
+    50%{transform:scale(1.15)}
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+button{
+    margin-top:35px;
+    padding:14px 35px;
+    border:none;
+    border-radius:30px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="heart">❤️</div>
+
+<h1>Antes de qualquer coisa...</h1>
+
+<p>
+Eu queria que você soubesse que eu pensei muito antes de escrever isso.
+<br><br>
+
+Eu sei que minhas atitudes machucaram alguém que só queria confiar em mim.
+Eu sei que um pedido de desculpa não apaga o que aconteceu, nem devolve
+automaticamente a segurança que eu perdi.
+<br><br>
+
+O meu maior erro foi não perceber o valor que eu tinha nas mãos enquanto
+eu ainda tinha você.
+</p>
+
+
+<div class="loading">
+<div class="bar"></div>
+</div>
+
+
+<button onclick="mostrar()">
+Abrir minha mensagem
+</button>
+
+
+</div>
+
+
+<script>
+
+function mostrar(){
+
+document.querySelector("p").innerHTML=
+`
+Eu não vim aqui prometer que tudo vai voltar a ser como antes.
+<br><br>
+
+Vim assumir minha parte. Eu errei, eu falhei e eu entendo porque você
+parou de acreditar em mim.
+<br><br>
+
+Dói saber que alguém que eu amo passou a duvidar de mim por causa das
+minhas escolhas.
+<br><br>
+
+Se um dia você olhar pra trás, eu espero que lembre que existiu alguém
+que aprendeu tarde demais o quanto você era importante.
+<br><br>
+
+Desculpa por ter machucado um amor que era verdadeiro.
+`;
+
+}
+
+</script>
+
+</body>
+</html>
